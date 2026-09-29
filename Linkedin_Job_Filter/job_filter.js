@@ -57,6 +57,7 @@
         /\bNNE\b/i,
         /\b UL Solutions \b/i,
         /\bInfosys\b/i,
+        /\bCarelon Global Solutions India\b/i,
         /\bTech Mahindra\b/i,
         /\bHCL\b/i,
         /\bTata Consultancy Services\b/i,
@@ -78,6 +79,7 @@
         /\bTata Technologies Ltd\b/i,
         /\bGE Vernova\b/i,
         /\bTELUS Digital\b/i,
+        /\bTresVista\b/i,
         /\bCargill\b/i,
         /\bcgi\b/i,
         /\bLarsen & Toubro\b/i,
@@ -409,6 +411,7 @@
         /(?:^|[^a-z0-9])Engineer III(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Data Conversion Developer(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Security(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Support(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Silicon(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Data Engineer(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])CAD Application(?:$|[^a-z0-9])/i,
@@ -531,7 +534,8 @@
                     '[data-view-name="job-card-title"]',
                     '.artdeco-entity-lockup__title a',
                     'h3 a',
-                    'h3'
+                    'h3',
+                    'p'
                 ].join(', ')
             );
 
@@ -921,7 +925,7 @@
 
         const elements =
             document.querySelectorAll(
-                'li, div[role="listitem"], article'
+                'li, div[role="listitem"], article, div[role="button"][componentkey^="job-card-component-"]'
             );
 
 
