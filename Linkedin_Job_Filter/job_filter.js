@@ -37,6 +37,9 @@
         // IT Services / Consulting
         // -------------------------
         /\bArup\b/i,
+        /\bSafeAI Global\b/i,
+        /\bTalentConnect\b/i,
+        /\bAlignerr\b/i,
         /\bwipro\b/i,
         /\bBristlecone\b/i,
         /\bBasenine\b/i,
@@ -352,6 +355,9 @@
         /(?:^|[^a-z0-9])Custom(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Developer III(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Assoc(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Staff(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Intern(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])intern(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Java(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Solution(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Architect(?:$|[^a-z0-9])/i,
