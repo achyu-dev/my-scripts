@@ -263,6 +263,10 @@
         /\bflex\b/i,
         /\bjabil\b/i,
         /\bJobBeeper\b/i,
+        /\bVisteon Corporation\b/i,
+        /\bBrightCHAMPS\b/i,
+        /\bClanX\b/i,
+        /\bDuck Creek Technologies\b/i,
     ];
 
 
@@ -421,6 +425,10 @@
         /(?:^|[^a-z0-9])Monitoring(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Diagnostics(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Materials(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Quantum(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Analytics(?:$|[^a-z0-9])/i,
+        /physics/i,
+        /(?:^|[^a-z0-9])Core(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Analyst(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Assembly(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Firmware Engineer(?:$|[^a-z0-9])/i,
@@ -448,8 +456,8 @@
         /(?:^|[^a-z0-9])CAD Application(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Wordpress(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Data Analyst(?:$|[^a-z0-9])/i,
-        /(?:^|[^a-z0-9])Analyticsz0-9])/i, 
-        /(?:^|[^a-z0-9])Staff[^a-z0-9])/i, 
+        /(?:^|[^a-z0-9])Analytics(?:$|[^a-z0-9])/i, 
+        /(?:^|[^a-z0-9])Staff(?:$|[^a-z0-9])/i, 
         /\bconsult(?:ant|ing)\b/i,
         /\bquality\s+ass(?:urance|uarance)\b/i,
         /\bquality\s+engineer\b/i,
