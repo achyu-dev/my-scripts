@@ -166,6 +166,16 @@
         /\bathenahealth \b/i,
         /\bFractal\b/i,
         /\bXylem\b/i,
+        /\bExotel\b/i,
+        /\bJobSPhere\b/i,
+        /\bWorkIndia\b/i,
+        /\bAppsForBharat\b/i,
+        /\bapna Advantage\b/i,
+        /\b7-Eleven Global Solution Center – India\b/i,
+        /\bMindbody\b/i,
+        // Case-sensitive so "Fullstack"/"fullstack" job titles are not blurred
+        /\bFullStack\b/,
+        /\bBT Group\b/i,
         // -------------------------
         // Semiconductor / Hardware
         // -------------------------
@@ -473,6 +483,17 @@
         /\b(?:software|swe|application|platform|backend|frontend|full[ -]?stack)\s*(?:engineer|developer)\s*[-,/]?\s*staff(?:[-\s]+level)?\b/i,
         /\bsalesforce\b/i,
         /\bpersistent disk\b/i,
+
+        // Applied / research roles (Applied Scientist, Applied AI, etc.)
+        /(?:^|[^a-z0-9])applied(?:$|[^a-z0-9])/i,
+        /\bresearch\s+(?:scientist|engineer)\b/i,
+        /(?:^|[^a-z0-9])researcher(?:$|[^a-z0-9])/i,
+
+        // Level 2 and above: SDE 2, SDE-III, SWE2, Software Engineer IV, etc.
+        /(?:^|[^a-z0-9])(?:sde|swe|sse|engineer|developer)[\s\-–—_]*(?:level[\s\-]*|l)?(?:[2-9]|ii|iii|iv|v|vi|vii|viii|ix|x)(?:$|[^a-z0-9])/i,
+
+        // "E2" anywhere in the title
+        /e2/i,
     ];
 
 
