@@ -176,6 +176,12 @@
         // Case-sensitive so "Fullstack"/"fullstack" job titles are not blurred
         /\bFullStack\b/,
         /\bBT Group\b/i,
+        /\bMeraki Labs\b/i,
+        /\bWarner Music Group\b/i,
+        /\bHirely\b/i,
+        // Generic service / consulting firms
+        /\bservices?\b/i,
+        /\bconsult(?:ing|ancy|ants?)\b/i,
         // -------------------------
         // Semiconductor / Hardware
         // -------------------------
@@ -266,7 +272,10 @@
         /\babb\b/i,
         /\bphilips\b/i,
         /\bsony\b/i,
+        /\bWapHire\b/i,
         /\bpanasonic\b/i,
+        /\bWorkElate\b/i,
+        /\bJobgether\b/i,
         /\blg electronics\b/i,
         /\bfoxconn\b/i,
         /\bLSEG\b/i,
@@ -277,6 +286,10 @@
         /\bBrightCHAMPS\b/i,
         /\bClanX\b/i,
         /\bDuck Creek Technologies\b/i,
+        /\bEvolute Group\b/i,
+        /\bForterro\b/i,
+        /\bUniversal Robots\b/i,
+        /\bSME Careers\b/i,
     ];
 
 
@@ -452,7 +465,17 @@
         /(?:^|[^a-z0-9])Digital Claims(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Engineer 2(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Engineer II(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Engineer - SOAR(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Analyzer(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Contractor(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])intern(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])ERP(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Internship(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Founding(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Bengaluru(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Bangalore(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])internship(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Short-range FAE(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])PowerCurve Developer(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Codex(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Claude(?:$|[^a-z0-9])/i,
@@ -468,7 +491,10 @@
         /(?:^|[^a-z0-9])Data Analyst(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Analytics(?:$|[^a-z0-9])/i, 
         /(?:^|[^a-z0-9])Staff(?:$|[^a-z0-9])/i, 
-        /\bconsult(?:ant|ing)\b/i,
+        /\bconsult(?:ant|ing|ancy)?\b/i,
+        /\bservices?\b/i,
+        /\bcompliance\b/i,
+        /\bsystems?\s+engineer/i,
         /\bquality\s+ass(?:urance|uarance)\b/i,
         /\bquality\s+engineer\b/i,
         /(?:^|[^a-z0-9])qa(?:$|[^a-z0-9])/i,
@@ -491,6 +517,16 @@
 
         // Level 2 and above: SDE 2, SDE-III, SWE2, Software Engineer IV, etc.
         /(?:^|[^a-z0-9])(?:sde|swe|sse|engineer|developer)[\s\-–—_]*(?:level[\s\-]*|l)?(?:[2-9]|ii|iii|iv|v|vi|vii|viii|ix|x)(?:$|[^a-z0-9])/i,
+
+        // Integration / verification roles
+        /(?:^|[^a-z0-9])integration(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])verification(?:$|[^a-z0-9])/i,
+
+        // Vendor / experience roles
+        /(?:^|[^a-z0-9])vendor(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])experience(?:$|[^a-z0-9])/i,
+
+        /(?:^|[^a-z0-9])robotics(?:$|[^a-z0-9])/i,
 
         // "E2" anywhere in the title
         /e2/i,
