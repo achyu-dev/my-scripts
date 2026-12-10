@@ -39,6 +39,7 @@
         /\bArup\b/i,
         /\bSafeAI Global\b/i,
         /\bTalentConnect\b/i,
+        /\balgoleap\b/i,
         /\bAlignerr\b/i,
         /\bwipro\b/i,
         /\bBristlecone\b/i,
@@ -179,9 +180,15 @@
         /\bMeraki Labs\b/i,
         /\bWarner Music Group\b/i,
         /\bHirely\b/i,
+        /\bFortee\b/i,
         // Generic service / consulting firms
         /\bservices?\b/i,
         /\bconsult(?:ing|ancy|ants?)\b/i,
+        /\bVeStaff\b/i,
+        // Case-sensitive so lowercase "ring" in ordinary text is not matched
+        /\bRing\b/,
+        // Accepts straight or curly apostrophe
+        /\bMoody['’]s Corporation\b/i,
         // -------------------------
         // Semiconductor / Hardware
         // -------------------------
@@ -273,6 +280,10 @@
         /\bphilips\b/i,
         /\bsony\b/i,
         /\bWapHire\b/i,
+        /\bToshiba\b/i,
+        /\bLam Research\b/i,
+        // Case-sensitive so lowercase "hp" in ordinary text is not matched
+        /\bHP\b/,
         /\bpanasonic\b/i,
         /\bWorkElate\b/i,
         /\bJobgether\b/i,
@@ -290,6 +301,8 @@
         /\bForterro\b/i,
         /\bUniversal Robots\b/i,
         /\bSME Careers\b/i,
+        /\bSii Poland\b/i,
+        /\bPeople Inc\b\.?/i,
     ];
 
 
@@ -362,6 +375,10 @@
         // Use letter/digit boundaries because JavaScript treats `_` as
         // a word character (for example, `_Embedded` misses `\b`).
         /(?:^|[^a-z0-9])embedded(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Conversational(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Design(?:er|ers|ing)?(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Demo(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])IT(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])test(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])testing(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])power apps(?:$|[^a-z0-9])/i,
@@ -470,6 +487,28 @@
         /(?:^|[^a-z0-9])Contractor(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])intern(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])ERP(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])CRM(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])validation(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Sidewalk(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])ServiceNow(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])SAP(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])ABAP(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])CMT(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])AFT(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])RBS(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])VP(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])AVP(?:$|[^a-z0-9])/i,
+        // Expansion: also covers "Assistant Vice President", "Associate Vice President"
+        /(?:^|[^a-z0-9])Vice[\s-]+President(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Tax(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Business(?:$|[^a-z0-9])/i,
+        // Matches Fullfillment, Fulfillment, Fulfilment, Fullfilment
+        /(?:^|[^a-z0-9])Ful{1,2}fill?ment(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])External(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])ASIN(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Importer(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])PaySec(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])StoreSec(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Internship(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Founding(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Bengaluru(?:$|[^a-z0-9])/i,
@@ -527,6 +566,10 @@
         /(?:^|[^a-z0-9])experience(?:$|[^a-z0-9])/i,
 
         /(?:^|[^a-z0-9])robotics(?:$|[^a-z0-9])/i,
+
+        // GTM roles (GTM Engineer, GTM Ops, etc.)
+        /(?:^|[^a-z0-9])GTM(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])FTC(?:$|[^a-z0-9])/i,
 
         // "E2" anywhere in the title
         /e2/i,
