@@ -39,6 +39,7 @@
         /\bArup\b/i,
         /\bSafeAI Global\b/i,
         /\bTalentConnect\b/i,
+        /\bElectrolux Group\b/i,
         /\balgoleap\b/i,
         /\bAlignerr\b/i,
         /\bwipro\b/i,
@@ -303,6 +304,8 @@
         /\bSME Careers\b/i,
         /\bSii Poland\b/i,
         /\bPeople Inc\b\.?/i,
+        /\bRevolut\b/i,
+        /\bDigiKey Global Capability Center\b/i,
     ];
 
 
@@ -427,6 +430,12 @@
         /(?:^|[^a-z0-9])Systems(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])BIW Design Engineer(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Forward Deployed Engineer(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Forward Deployed(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Buildathon(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Cohort(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Unpaid(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Training(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Tuition(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Payroll(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])IT Engineer(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])RTOS(?:$|[^a-z0-9])/i,
@@ -570,6 +579,17 @@
         // GTM roles (GTM Engineer, GTM Ops, etc.)
         /(?:^|[^a-z0-9])GTM(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])FTC(?:$|[^a-z0-9])/i,
+
+        // Leadership roles ("Project Leader", "Leader", "Team Leader", etc.)
+        /(?:^|[^a-z0-9])Project Leader(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Leader(?:$|[^a-z0-9])/i,
+
+        // FDE, AIDLC expert, and seniority levels
+        /(?:^|[^a-z0-9])FDE(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])AIDLC(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Mid(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Sr\.?(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Senior(?:$|[^a-z0-9])/i,
 
         // "E2" anywhere in the title
         /e2/i,
