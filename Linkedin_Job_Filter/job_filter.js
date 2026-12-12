@@ -183,6 +183,10 @@
         /\bHirely\b/i,
         /\bFortee\b/i,
         // Generic service / consulting firms
+        /\bBCG X\b/i,
+        /\bBCG\b/i,
+        /\bBoston Consulting Group\b/i,
+        /\bC5i\b/i,
         /\bservices?\b/i,
         /\bconsult(?:ing|ancy|ants?)\b/i,
         /\bVeStaff\b/i,
