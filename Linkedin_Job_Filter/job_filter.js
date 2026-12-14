@@ -37,6 +37,9 @@
         // IT Services / Consulting
         // -------------------------
         /\bArup\b/i,
+        /\bTolication\b/i,
+        /\bQuantum\b/i,
+        /\bOutsourced Pro Global\b/i,
         /\bSafeAI Global\b/i,
         /\bTalentConnect\b/i,
         /\bElectrolux Group\b/i,
