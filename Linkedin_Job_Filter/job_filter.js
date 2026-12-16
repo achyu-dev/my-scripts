@@ -42,6 +42,8 @@
         /\bOutsourced Pro Global\b/i,
         /\bSafeAI Global\b/i,
         /\bTalentConnect\b/i,
+        /\bWorkafy\b/i,
+        /\bQuickhyre AI\b/i,
         /\bElectrolux Group\b/i,
         /\balgoleap\b/i,
         /\bAlignerr\b/i,
