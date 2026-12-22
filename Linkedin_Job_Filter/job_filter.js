@@ -195,6 +195,13 @@
         /\bservices?\b/i,
         /\bconsult(?:ing|ancy|ants?)\b/i,
         /\bVeStaff\b/i,
+        /\bTrueShortlist\b/i,
+        /\bGainwell Technologies\b/i,
+        /\bXander Continental LLP\b/i,
+        /\bTalent to Opportunity\b/i,
+        /\bDuruper\b/i,
+        /\bMyCareernet\b/i,
+        /\bActalent\b/i,
         // Case-sensitive so lowercase "ring" in ordinary text is not matched
         /\bRing\b/,
         // Accepts straight or curly apostrophe
@@ -315,6 +322,12 @@
         /\bPeople Inc\b\.?/i,
         /\bRevolut\b/i,
         /\bDigiKey Global Capability Center\b/i,
+        /\bStryker\b/i,
+        /\bHaleon\b/i,
+        /\bScopely\b/i,
+        // Exact, case-sensitive match for this full company name
+        /\bAI CERTs® - India\b/,
+        /\bInferigence Quotient Pvt Ltd\b/i,
     ];
 
 
@@ -415,6 +428,7 @@
         /(?:^|[^a-z0-9])C\+\+(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Developer(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Advocate(?:$|[^a-z0-9])/i,
+        /(?:^|[^a-z0-9])Advisor(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Custom(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Developer III(?:$|[^a-z0-9])/i,
         /(?:^|[^a-z0-9])Assoc(?:$|[^a-z0-9])/i,
