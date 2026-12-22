@@ -51,6 +51,7 @@
         /\bBristlecone\b/i,
         /\bBasenine\b/i,
         /\bAon\b/i,
+        /\bdentsu\b/i,
         /\bHONHR\b/i,
         /\bFoundrings LLP\b/i,
         /\bMindnexa Solutions\b/i,
