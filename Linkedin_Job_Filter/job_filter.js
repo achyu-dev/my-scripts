@@ -203,6 +203,15 @@
         /\bDuruper\b/i,
         /\bMyCareernet\b/i,
         /\bActalent\b/i,
+        // No trailing \b: it would fail after ")" when followed by a space
+        /\bFirst American \(India\)/i,
+        /\bHuron\b/i,
+        /\b21K School\b/i,
+        // Case-sensitive so lowercase "hid" in ordinary text is not matched
+        /\bHID\b/,
+        /\bPoint72\b/i,
+        /\bGloballi\b/i,
+        /\bJoblet-AI\b/i,
         // Case-sensitive so lowercase "ring" in ordinary text is not matched
         /\bRing\b/,
         // Accepts straight or curly apostrophe
