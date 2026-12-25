@@ -328,6 +328,9 @@
         /\bForterro\b/i,
         /\bUniversal Robots\b/i,
         /\bSME Careers\b/i,
+        /\bDesign Tokri\b/i,
+        /\bVegapay\b/i,
+        /\bSaarthi\b/i,
         /\bSii Poland\b/i,
         /\bPeople Inc\b\.?/i,
         /\bRevolut\b/i,
@@ -364,25 +367,15 @@
         // -------------------------
 
         /semiconductor manufacturing/i,
-
         /\bsemiconductors\b/i,
-
         /consumer electronics/i,
-
         /computers and electronics manufacturing/i,
-
         /computer hardware manufacturing/i,
-
         /electrical equipment manufacturing/i,
-
         /appliances, electrical, and electronics manufacturing/i,
-
         /electronics manufacturing/i,
-
         /electronic manufacturing services/i,
-
         /embedded systems/i,
-
         /industrial automation/i
     ];
 
